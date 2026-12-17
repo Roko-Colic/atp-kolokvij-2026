@@ -10,7 +10,7 @@ Pandoc je program koji preko naredbi u terminalu pretvara datoteku iz jednog for
 | Podatak | Vrijednost |
 | --- | --- |
 | Autor | Roko Colić |
-| Datum | 2026-12-17 |
+| Datum | 17. 12. 2026. |
 | Verzija Pandoca | 3.8.2 |
 
 ## Poveznica
