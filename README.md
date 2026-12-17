@@ -1,7 +1,5 @@
 # Opis alata Pandoc
 
----
-
 ## Definicija
 Pandoc je program koji preko naredbi u terminalu pretvara datoteku iz jednog formata u drugi.
 

@@ -1,7 +1,5 @@
 # Kako Pandocom pretvoriti Markdown datoteku u HTML
 
----
-
 ## Cilj
 
 Uspješna pretvorba datoteke; mapa mora sadržavati `uputa.md` i `uputa.html`.
